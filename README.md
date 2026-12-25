@@ -189,7 +189,7 @@ The `sample` module is a small notes app with a four-step tour over the search b
 ## Requirements
 
 - Android with `minSdk` 24 or higher
-- `compileSdk` 37.1 or higher (Compose BOM 2026.12 asks for it)
+- `compileSdk` 37.2 or higher
 - To build this repository: JDK 17 or newer and Android SDK 37.2; the Gradle wrapper downloads the rest
 
 ## Tech stack
